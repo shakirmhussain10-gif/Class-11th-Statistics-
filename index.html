@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class 11 Statistics | Punjab Textbook Board Study Guide</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <h1>📊 Class 11 Statistics</h1>
+        <p>Punjab Curriculum & Textbook Board, Lahore — Complete Study Guide</p>
+      </div>
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-page="home">Home</button>
+        <button class="nav-tab" data-page="study">Study</button>
+        <button class="nav-tab" data-page="pdfs">PDFs</button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="home-page" class="container" style="display:block; grid-template-columns:1fr;">
+    <div class="hero">
+      <h2>Complete Statistics Study Guide</h2>
+      <p>Chapter-wise notes, MCQs with answers, and short questions — based on Punjab Textbook Board Class 11 Statistics textbook. English language.</p>
+      <div class="stats-row" id="stats-row"></div>
+    </div>
+    <div class="pdf-grid" id="home-chapters"></div>
+  </div>
+
+  <div id="study-page" class="container hidden">
+    <aside class="sidebar">
+      <h3>Chapters</h3>
+      <ul class="chapter-list" id="chapter-list"></ul>
+      <div class="section-nav hidden" id="section-nav">
+        <h3>Sections</h3>
+        <div id="section-links"></div>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="view-tabs">
+        <button class="view-tab active" data-view="notes">📖 Notes</button>
+        <button class="view-tab" data-view="mcqs">✅ MCQs</button>
+        <button class="view-tab" data-view="shorts">📝 Short Questions</button>
+      </div>
+      <div id="content-area"></div>
+    </main>
+  </div>
+
+  <div id="pdfs-page" class="container hidden" style="grid-template-columns:1fr;">
+    <div class="content-card">
+      <h2>📄 Chapter-wise PDFs</h2>
+      <p style="color:var(--text-muted);margin-bottom:1.5rem;">White background, black text — optimized for reading. Click to open in built-in PDF reader.</p>
+      <div class="pdf-grid" id="pdf-grid"></div>
+    </div>
+  </div>
+
+  <div class="pdf-modal" id="pdf-modal">
+    <div class="pdf-modal-header">
+      <h3 id="pdf-modal-title">PDF Reader</h3>
+      <button class="pdf-close" id="pdf-close">✕ Close</button>
+    </div>
+    <div class="pdf-modal-body">
+      <iframe id="pdf-frame" title="PDF Reader"></iframe>
+    </div>
+  </div>
+
+  <footer>
+    Class 11 Statistics Study Guide · Punjab Textbook Board · English
+  </footer>
+
+  <script src="data/chapters.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

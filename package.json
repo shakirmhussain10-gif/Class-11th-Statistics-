@@ -1,0 +1,13 @@
+{
+  "name": "class11-statistics",
+  "version": "1.0.0",
+  "description": "Class 11 Statistics Study Guide - Punjab Textbook Board",
+  "scripts": {
+    "start": "npx serve .",
+    "generate-pdfs": "node scripts/generate-pdfs.js"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.0.0",
+    "serve": "^14.2.4"
+  }
+}
