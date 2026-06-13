@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { margin: 20mm 15mm; size: A4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #000;
+    background: #fff;
+    padding: 0;
+  }
+  .cover {
+    text-align: center;
+    padding: 60px 20px;
+    page-break-after: always;
+    border: 2px solid #000;
+    margin-bottom: 20px;
+  }
+  .cover h1 { font-size: 22pt; margin-bottom: 10px; }
+  .cover h2 { font-size: 16pt; font-weight: normal; margin-bottom: 30px; }
+  .cover p { font-size: 11pt; margin: 5px 0; }
+  h2.chapter-title {
+    font-size: 16pt;
+    border-bottom: 2px solid #000;
+    padding-bottom: 8px;
+    margin: 25px 0 15px;
+    page-break-after: avoid;
+  }
+  h3.section-title {
+    font-size: 13pt;
+    margin: 18px 0 10px;
+    page-break-after: avoid;
+  }
+  p { margin-bottom: 8px; text-align: justify; }
+  ul, ol { margin: 8px 0 8px 25px; }
+  li { margin-bottom: 4px; }
+  strong { font-weight: bold; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 10pt;
+  }
+  th, td {
+    border: 1px solid #000;
+    padding: 5px 8px;
+    text-align: left;
+  }
+  th { background: #f0f0f0; font-weight: bold; }
+  .mcq-block, .short-block {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px dotted #ccc;
+    page-break-inside: avoid;
+  }
+  .mcq-block .q { font-weight: bold; margin-bottom: 5px; }
+  .mcq-block .opts { margin-left: 15px; }
+  .mcq-block .ans { margin-top: 5px; font-style: italic; }
+  .short-block .q { font-weight: bold; margin-bottom: 5px; }
+  .short-block .a { margin-left: 15px; }
+  .page-header {
+    text-align: center;
+    font-size: 9pt;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+  }
+  .section-divider {
+    page-break-before: always;
+    margin-top: 0;
+  }
+  .section-divider h2 {
+    font-size: 14pt;
+    text-align: center;
+    border: 1px solid #000;
+    padding: 10px;
+    margin-bottom: 15px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="cover">
+    <p style="font-size:10pt;margin-bottom:30px;">PUNJAB CURRICULUM AND TEXTBOOK BOARD, LAHORE</p>
+    <h1>A Textbook of STATISTICS</h1>
+    <h2>For Class 11</h2>
+    <p style="margin-top:40px;font-size:14pt;font-weight:bold;">Chapter 1</p>
+    <p style="font-size:13pt;">Introduction to Statistics</p>
+    <p style="margin-top:40px;">Complete Study Guide</p>
+    <p>Notes · MCQs · Short Questions with Answers</p>
+    <p style="margin-top:30px;font-size:10pt;">English Language</p>
+  </div>
+
+  <div class="page-header">Class 11 Statistics — Chapter 1: Introduction to Statistics</div>
+  <h2 class="chapter-title">CHAPTER 1: INTRODUCTION TO STATISTICS</h2><h3 class="section-title">STUDY NOTES</h3><h3 class="section-title">1.1 Introduction</h3>
+<p>The word <strong>statistics</strong> was first used by <strong>Gottfried Achenwall</strong> in the mid-18th century as the <em>science of Statecraft</em> — the collection and use of data by the state.</p>
+<ul>
+<li><strong>Baron (1770):</strong> Word appeared in <em>The elements of universal erudition</em> (Yule).</li>
+<li><strong>E.A.W. Zimmermann (1787):</strong> Used the term with a wider definition.</li>
+<li><strong>Encyclopedia Britannica (1797):</strong> Term appeared.</li>
+<li><strong>Sir John Sinclair (1791–1799):</strong> Statistical account of Scotland.</li>
+</ul>
+<p>In the 19th century, the meaning expanded to cover numerical data of almost any subject and its interpretation through analysis.</p>
+<ul>
+<li><strong>Data:</strong> Numerical facts (plural).</li>
+<li><strong>Datum:</strong> A single numerical fact.</li>
+</ul>
+<p>In the 1920s, experimental sciences needed reliable methods for analyzing experiments and surveys. Modern statistics includes <strong>probability theory</strong> and <strong>applied mathematics</strong>. Computers make routine analysis possible but are tools for applying theory, not part of statistical theory itself.</p>
+<p><strong>Formal Definition:</strong> Statistics is <em>the mathematical science of making decisions and drawing conclusions from data in situations of uncertainty</em>.</p>
+<p>It involves designing experiments, collection, organization, summarization, analysis and interpretation of numerical data.</p>
+<p><strong>Day-to-day usage:</strong> Numbers or facts (births, deaths, accidents).</p>
+<p><strong>Scientific term:</strong> Statistics is the plural of <em>statistic</em> — a quantity calculated from sample values.</p><h3 class="section-title">1.1.1 Definitions</h3>
+<p><strong>Example 1.1:</strong> A survey of 500 college students found 300 females. Question: Is there evidence that more students are females?</p>
+<ul>
+<li><strong>Population:</strong> The total group under discussion; the group to which results will be generalized. <em>Example:</em> All students in the college.</li>
+<li><strong>Sample:</strong> A subset of the population chosen to draw inferences. Must be <em>representative</em>. <em>Example:</em> The 500 students surveyed.</li>
+<li><strong>Ratio:</strong> The fraction A/B. <em>Example:</em> Male-to-female ratio = 200/300.</li>
+<li><strong>Proportion:</strong> A special ratio of part to total. Multiplied by 100 gives percentage. <em>Example:</em> Females = 300/500 = 60%.</li>
+<li><strong>Parameter:</strong> Quantity computed from a population. Fixed/constant, usually unknown. <em>Example:</em> Proportion of females in whole population.</li>
+<li><strong>Statistic:</strong> Quantity computed from a sample. Varies from sample to sample. <em>Example:</em> Proportion of females in a sample.</li>
+<li><strong>Sampling Variability:</strong> Different samples from the same population may differ (e.g., different numbers of females in samples of 500).</li>
+<li><strong>Experiment:</strong> Study where scientist controls allocation of treatments. Every unit must be capable of receiving every treatment via an objective allocation mechanism.</li>
+<li><strong>Sample Surveys:</strong> No treatments; units listed in a frame; sample selected via selection mechanism. Main difference: experiments control <em>allocation</em>, surveys control <em>selection</em>.</li>
+<li><strong>Constant:</strong> Quantities that do not vary (π ≈ 3.14159, e ≈ 2.71828, 4, 25).</li>
+<li><strong>Order Statistic:</strong> Data arranged in order: Y<sub>(1)</sub>, Y<sub>(2)</sub>, …, Y<sub>(n)</sub>. Y<sub>(1)</sub> = minimum, Y<sub>(n)</sub> = maximum.</li>
+</ul>
+<p><strong>Minimum Order Statistic (Y<sub>(1)</sub>):</strong> Smallest value. <strong>Maximum Order Statistic (Y<sub>(n)</sub>):</strong> Largest value.</p>
+<p><strong>Ascending order:</strong> Increasing magnitude. <strong>Descending order:</strong> Decreasing magnitude.</p>
+<p><strong>Mathematical Model:</strong> Statement for studying/predicting experiment results using probability distributions.</p>
+<p><strong>Linear Additive Model (Eq. 1.1):</strong> Y<sub>i</sub> = μ + ε<sub>i</sub></p>
+<ul>
+<li>Y<sub>i</sub> = individual observation</li>
+<li>μ (mu) = population mean</li>
+<li>ε<sub>i</sub> (epsilon) = random error (chance variation, NOT human error)</li>
+</ul>
+<p><strong>Eq. 1.2:</strong> ε<sub>i</sub> = Y<sub>i</sub> − μ. Random errors assumed from population with <strong>zero mean</strong>. (Y<sub>i</sub> − μ) is called <strong>deviation</strong>.</p><h3 class="section-title">1.1.2 Notations</h3>
+<p><strong>Sigma (Σ):</strong> Shorthand for sum.</p>
+<p>Y<sub>1</sub> + Y<sub>2</sub> + Y<sub>3</sub> + Y<sub>4</sub> + Y<sub>5</sub> = Σ<sub>i=1</sub><sup>5</sup> Y<sub>i</sub></p>
+<p><strong>Examples:</strong></p>
+<ul>
+<li>Σ 2<sup>Y</sup> where Y ∈ D = {2,3,4,7} → 2² + 2³ + 2⁴ + 2⁷</li>
+<li>Σ P(Y) = P(2) + P(3) + P(4) + P(7)</li>
+</ul>
+<p><strong>Product (Π):</strong> Shorthand for multiplication.</p>
+<p>Π<sub>i=1</sub><sup>n</sup> Y<sub>i</sub> = Y<sub>1</sub> × Y<sub>2</sub> × … × Y<sub>n</sub></p>
+<p>If Y<sub>1</sub>=2, Y<sub>2</sub>=3, Y<sub>3</sub>=5 → Π = 2×3×5 = 30</p>
+<p><strong>Factorial (n!):</strong> n! = n·(n−1)·(n−2)…(3)·(2)·(1)</p>
+<p>4! = 24, 1! = 1, <strong>0! = 1</strong></p><h3 class="section-title">1.2 Importance of Statistics in Various Disciplines</h3>
+<p>Statistics is applicable in almost all research fields because data collection involves variability. Researchers use it for analysis, interpretation, and communication.</p>
+<p><strong>Examples of questions statistics answers:</strong></p>
+<ol>
+<li>How much better wheat yield with a new fertilizer?</li>
+<li>Are company sales likely to increase next quarter?</li>
+<li>What insecticide dose monitors insect population?</li>
+<li>What is likely weather in coming season?</li>
+</ol>
+<ul>
+<li><strong>Econometrics:</strong> Statistics in Economics.</li>
+<li><strong>Biometry:</strong> Statistics in biological sciences.</li>
+<li><strong>Psychometry:</strong> Statistics in psychology.</li>
+</ul>
+<p><strong>1.2.1 Social Sciences:</strong> Establish relationships between variables via hypotheses and statistical techniques. Econometric models used for forecasting.</p>
+<p><strong>1.2.2 Plant Sciences:</strong> Efficient experiment planning. <em>Designs of Experiments</em> for new crop varieties. Optimum plot sizes for wheat, cotton, sugarcane.</p>
+<p><strong>1.2.3 Physical Sciences:</strong> Linear and nonlinear regression for cause-effect relationships. Computer simulation of processes.</p>
+<p><strong>1.2.4 Medical Sciences:</strong> Effectiveness of drugs, environmental factors, heritability. Planning investigations with limited resources.</p><h3 class="section-title">1.3 Variables</h3>
+<p><strong>Variable:</strong> A characteristic that varies from individual to individual in a population.</p>
+<p><strong>Examples:</strong> Plant height, number of plants per plot, eye color.</p>
+<p><strong>Notation:</strong> Y = variable; Y<sub>i</sub> = i-th observation; Y<sub>1</sub>, Y<sub>2</sub>, …, Y<sub>n</sub> = n observations.</p>
+<p><strong>Example:</strong> Heights of 5 wheat plants: 87, 90, 92, 89, 95 cm.</p>
+<ul>
+<li><strong>Fixed/Mathematical Variable:</strong> Value determined beforehand (fertilizer amount, insecticide dose).</li>
+<li><strong>Random Variable:</strong> Value cannot be exactly determined beforehand (yield, response to insecticide).</li>
+</ul>
+<p><strong>1.3.1 Quantitative Variable:</strong> Capable of numerical value.</p>
+<ul>
+<li><strong>Continuous:</strong> All values within an interval (pressure, height, temperature).</li>
+<li><strong>Discrete:</strong> Isolated points, usually positive integers (students in class, plants per plot, insects per unit area).</li>
+</ul>
+<p><strong>1.3.2 Qualitative/Categorical Variable:</strong> Not numerical; individuals allocated to mutually exclusive categories (sex, color, satisfaction level).</p>
+<p><strong>Example 1.2:</strong> Soap brands (Lux, Rexona, Lux, Capry, Rexona) → <strong>Categorical variable</strong>.</p>
+<p><strong>Example 1.3:</strong> Students per section: 41, 45, 47, 37, 35, 45, 42 → <strong>Quantitative, Discrete</strong>.</p><h3 class="section-title">1.4 Descriptive and Inferential Statistics</h3>
+<p><strong>Descriptive Statistics:</strong> Procedures for:</p>
+<ol>
+<li>Organizing data from a sample</li>
+<li>Summarizing (graphs, mean, proportion, variance)</li>
+<li>Presenting summaries understandably</li>
+</ol>
+<p><strong>Inferential Statistics:</strong> Inferring population characteristics from sample characteristics. Strengthened by <strong>probability theory</strong>. Generalizations involve risk — statisticians make <em>probabilistic statements</em>, not absolute proofs.</p>
+<p><strong>Statistical Problem:</strong> Making statements about a population from a sample, accounting for variability. Requires assumptions about data production (statistical model).</p>
+<p><strong>Four main aspects:</strong></p>
+<ol>
+<li>Clear definition of population and objectives</li>
+<li>Design of experiment or sampling procedure</li>
+<li>Collection, organization, and analysis of data</li>
+<li>Selection of suitable model and making population statements from sample</li>
+</ol><h3 class="section-title">1.5 Sources of Data</h3>
+<ul>
+<li><strong>Primary Data:</strong> Raw data collected directly from source; no statistical treatment (sorting/tabulation).</li>
+<li><strong>Secondary Data:</strong> Already collected by others; has undergone statistical treatment.</li>
+</ul>
+<p><strong>1.5.1 Sources of Primary Data:</strong></p>
+<ol>
+<li><strong>Personal Investigation:</strong> Accurate, reliable; only for small-scale projects.</li>
+<li><strong>Through Investigators:</strong> Trained investigators with questionnaires. Accurate but costly.</li>
+<li><strong>Through Questionnaire:</strong> Mailed; cheap but high non-response rate.</li>
+<li><strong>Through Local Sources:</strong> Quick but rough estimates.</li>
+<li><strong>Through Telephone:</strong> Quick and accurate.</li>
+<li><strong>Through Internet:</strong> Modern IT contact method.</li>
+</ol>
+<p><em>Important:</em> Check primary data for inconsistent observations before statistical treatment.</p>
+<p><strong>1.5.2 Sources of Secondary Data:</strong></p>
+<ol>
+<li>Government organizations (Bureau of Statistics, Crop Reporting, Census)</li>
+<li>Semi-government (Municipal committees, District Councils, banks)</li>
+<li>Teaching and research organizations</li>
+<li>Research journals and newspapers</li>
+<li>Internet</li>
+</ol><div class="section-divider"><h2>MCQs — Chapter 1</h2></div><div class="mcq-block">
+      <div class="q">Q1. Who first used the word 'statistics'?</div>
+      <div class="opts">
+        <div>a) Sir John Sinclair</div><div>b) Gottfried Achenwall</div><div>c) Baron</div><div>d) Zimmermann</div>
+      </div>
+      <div class="ans">Answer: b) Gottfried Achenwall</div>
+    </div><div class="mcq-block">
+      <div class="q">Q2. Statistics was originally defined as the science of:</div>
+      <div class="opts">
+        <div>a) Mathematics</div><div>b) Statecraft</div><div>c) Economics</div><div>d) Biology</div>
+      </div>
+      <div class="ans">Answer: b) Statecraft</div>
+    </div><div class="mcq-block">
+      <div class="q">Q3. A single numerical fact is called:</div>
+      <div class="opts">
+        <div>a) Data</div><div>b) Datum</div><div>c) Statistic</div><div>d) Parameter</div>
+      </div>
+      <div class="ans">Answer: b) Datum</div>
+    </div><div class="mcq-block">
+      <div class="q">Q4. The formal definition of Statistics is:</div>
+      <div class="opts">
+        <div>a) Collection of numbers</div><div>b) Mathematical science of making decisions from data in uncertainty</div><div>c) Study of graphs</div><div>d) Science of counting</div>
+      </div>
+      <div class="ans">Answer: b) Mathematical science of making decisions from data in uncertainty</div>
+    </div><div class="mcq-block">
+      <div class="q">Q5. A subset of population is called:</div>
+      <div class="opts">
+        <div>a) Parameter</div><div>b) Sample</div><div>c) Ratio</div><div>d) Constant</div>
+      </div>
+      <div class="ans">Answer: b) Sample</div>
+    </div><div class="mcq-block">
+      <div class="q">Q6. Quantity computed from population is:</div>
+      <div class="opts">
+        <div>a) Statistic</div><div>b) Parameter</div><div>c) Ratio</div><div>d) Proportion</div>
+      </div>
+      <div class="ans">Answer: b) Parameter</div>
+    </div><div class="mcq-block">
+      <div class="q">Q7. Quantity computed from sample is:</div>
+      <div class="opts">
+        <div>a) Parameter</div><div>b) Statistic</div><div>c) Constant</div><div>d) Datum</div>
+      </div>
+      <div class="ans">Answer: b) Statistic</div>
+    </div><div class="mcq-block">
+      <div class="q">Q8. Proportion of females 300/500 as percentage is:</div>
+      <div class="opts">
+        <div>a) 30%</div><div>b) 50%</div><div>c) 60%</div><div>d) 70%</div>
+      </div>
+      <div class="ans">Answer: c) 60%</div>
+    </div><div class="mcq-block">
+      <div class="q">Q9. In Yᵢ = μ + εᵢ, μ represents:</div>
+      <div class="opts">
+        <div>a) Random error</div><div>b) Population mean</div><div>c) Individual observation</div><div>d) Deviation</div>
+      </div>
+      <div class="ans">Answer: b) Population mean</div>
+    </div><div class="mcq-block">
+      <div class="q">Q10. Sum of random errors is assumed to be:</div>
+      <div class="opts">
+        <div>a) One</div><div>b) Zero</div><div>c) Positive</div><div>d) Negative</div>
+      </div>
+      <div class="ans">Answer: b) Zero</div>
+    </div><div class="mcq-block">
+      <div class="q">Q11. (Yᵢ − μ) is called:</div>
+      <div class="opts">
+        <div>a) Variance</div><div>b) Deviation</div><div>c) Proportion</div><div>d) Ratio</div>
+      </div>
+      <div class="ans">Answer: b) Deviation</div>
+    </div><div class="mcq-block">
+      <div class="q">Q12. 0! equals:</div>
+      <div class="opts">
+        <div>a) 0</div><div>b) 1</div><div>c) undefined</div><div>d) 10</div>
+      </div>
+      <div class="ans">Answer: b) 1</div>
+    </div><div class="mcq-block">
+      <div class="q">Q13. Σ notation represents:</div>
+      <div class="opts">
+        <div>a) Product</div><div>b) Sum</div><div>c) Factorial</div><div>d) Ratio</div>
+      </div>
+      <div class="ans">Answer: b) Sum</div>
+    </div><div class="mcq-block">
+      <div class="q">Q14. Π notation represents:</div>
+      <div class="opts">
+        <div>a) Sum</div><div>b) Product</div><div>c) Division</div><div>d) Subtraction</div>
+      </div>
+      <div class="ans">Answer: b) Product</div>
+    </div><div class="mcq-block">
+      <div class="q">Q15. Statistics applied in Economics is:</div>
+      <div class="opts">
+        <div>a) Biometry</div><div>b) Econometrics</div><div>c) Psychometry</div><div>d) Demography</div>
+      </div>
+      <div class="ans">Answer: b) Econometrics</div>
+    </div><div class="mcq-block">
+      <div class="q">Q16. Statistics in biological sciences is:</div>
+      <div class="opts">
+        <div>a) Econometrics</div><div>b) Biometry</div><div>c) Psychometry</div><div>d) Geostatistics</div>
+      </div>
+      <div class="ans">Answer: b) Biometry</div>
+    </div><div class="mcq-block">
+      <div class="q">Q17. A characteristic varying among individuals is:</div>
+      <div class="opts">
+        <div>a) Constant</div><div>b) Variable</div><div>c) Parameter</div><div>d) Statistic</div>
+      </div>
+      <div class="ans">Answer: b) Variable</div>
+    </div><div class="mcq-block">
+      <div class="q">Q18. Number of students in a class is:</div>
+      <div class="opts">
+        <div>a) Continuous</div><div>b) Discrete quantitative</div><div>c) Categorical</div><div>d) Constant</div>
+      </div>
+      <div class="ans">Answer: b) Discrete quantitative</div>
+    </div><div class="mcq-block">
+      <div class="q">Q19. Height of students is:</div>
+      <div class="opts">
+        <div>a) Categorical</div><div>b) Continuous quantitative</div><div>c) Discrete</div><div>d) Constant</div>
+      </div>
+      <div class="ans">Answer: b) Continuous quantitative</div>
+    </div><div class="mcq-block">
+      <div class="q">Q20. Sex (male/female) is:</div>
+      <div class="opts">
+        <div>a) Quantitative</div><div>b) Categorical/Qualitative</div><div>c) Continuous</div><div>d) Discrete</div>
+      </div>
+      <div class="ans">Answer: b) Categorical/Qualitative</div>
+    </div><div class="mcq-block">
+      <div class="q">Q21. Yield from a plot is example of:</div>
+      <div class="opts">
+        <div>a) Fixed variable</div><div>b) Random variable</div><div>c) Constant</div><div>d) Parameter</div>
+      </div>
+      <div class="ans">Answer: b) Random variable</div>
+    </div><div class="mcq-block">
+      <div class="q">Q22. Descriptive statistics deals with:</div>
+      <div class="opts">
+        <div>a) Population inference</div><div>b) Organizing and summarizing data</div><div>c) Probability only</div><div>d) Experiments only</div>
+      </div>
+      <div class="ans">Answer: b) Organizing and summarizing data</div>
+    </div><div class="mcq-block">
+      <div class="q">Q23. Inferential statistics uses:</div>
+      <div class="opts">
+        <div>a) Only graphs</div><div>b) Sample to infer about population</div><div>c) Only means</div><div>d) No probability</div>
+      </div>
+      <div class="ans">Answer: b) Sample to infer about population</div>
+    </div><div class="mcq-block">
+      <div class="q">Q24. Primary data is:</div>
+      <div class="opts">
+        <div>a) Already tabulated</div><div>b) First-hand collected raw data</div><div>c) From journals</div><div>d) From internet only</div>
+      </div>
+      <div class="ans">Answer: b) First-hand collected raw data</div>
+    </div><div class="mcq-block">
+      <div class="q">Q25. Questionnaire method disadvantage:</div>
+      <div class="opts">
+        <div>a) Too costly</div><div>b) High non-response rate</div><div>c) Not quick</div><div>d) Inaccurate always</div>
+      </div>
+      <div class="ans">Answer: b) High non-response rate</div>
+    </div><div class="mcq-block">
+      <div class="q">Q26. Local sources give:</div>
+      <div class="opts">
+        <div>a) Accurate data</div><div>b) Quick but rough estimates</div><div>c) No data</div><div>d) Secondary data only</div>
+      </div>
+      <div class="ans">Answer: b) Quick but rough estimates</div>
+    </div><div class="mcq-block">
+      <div class="q">Q27. Y₍₁₎ represents:</div>
+      <div class="opts">
+        <div>a) Maximum</div><div>b) Minimum order statistic</div><div>c) Mean</div><div>d) Median</div>
+      </div>
+      <div class="ans">Answer: b) Minimum order statistic</div>
+    </div><div class="mcq-block">
+      <div class="q">Q28. Main difference between experiment and survey:</div>
+      <div class="opts">
+        <div>a) Cost</div><div>b) Control over allocation vs selection</div><div>c) Sample size</div><div>d) Data type</div>
+      </div>
+      <div class="ans">Answer: b) Control over allocation vs selection</div>
+    </div><div class="mcq-block">
+      <div class="q">Q29. 4! equals:</div>
+      <div class="opts">
+        <div>a) 12</div><div>b) 16</div><div>c) 24</div><div>d) 32</div>
+      </div>
+      <div class="ans">Answer: c) 24</div>
+    </div><div class="mcq-block">
+      <div class="q">Q30. 2×3×5 using product notation equals:</div>
+      <div class="opts">
+        <div>a) 10</div><div>b) 30</div><div>c) 15</div><div>d) 60</div>
+      </div>
+      <div class="ans">Answer: b) 30</div>
+    </div><div class="section-divider"><h2>SHORT QUESTIONS — Chapter 1</h2></div><div class="short-block">
+      <div class="q">Q1. Define Statistics and give its formal definition.</div>
+      <div class="a">Ans: Statistics is the mathematical science of making decisions and drawing conclusions from data in situations of uncertainty. It involves designing experiments, collection, organization, summarization, analysis and interpretation of numerical data.</div>
+    </div><div class="short-block">
+      <div class="q">Q2. Define Population and Sample with example.</div>
+      <div class="a">Ans: Population is the total group to which results are generalized (all college students). Sample is a representative subset (500 surveyed students).</div>
+    </div><div class="short-block">
+      <div class="q">Q3. Define Parameter and Statistic.</div>
+      <div class="a">Ans: Parameter is a quantity computed from the entire population (fixed, usually unknown). Statistic is a quantity computed from a sample (varies between samples).</div>
+    </div><div class="short-block">
+      <div class="q">Q4. Distinguish between Ratio and Proportion.</div>
+      <div class="a">Ans: Ratio is fraction A/B of any two quantities. Proportion is ratio of part to total; multiplied by 100 gives percentage.</div>
+    </div><div class="short-block">
+      <div class="q">Q5. What is the Linear Additive Model? Define its terms.</div>
+      <div class="a">Ans: Yᵢ = μ + εᵢ. Yᵢ = observation, μ = population mean, εᵢ = random error (chance variation, not human error).</div>
+    </div><div class="short-block">
+      <div class="q">Q6. Define Sigma, Product and Factorial notation.</div>
+      <div class="a">Ans: Σ = sum, Π = product, n! = n×(n−1)×…×1. Note: 0! = 1.</div>
+    </div><div class="short-block">
+      <div class="q">Q7. Define Econometrics, Biometry and Psychometry.</div>
+      <div class="a">Ans: Econometrics = statistics in economics. Biometry = statistics in biological sciences. Psychometry = statistics in psychology.</div>
+    </div><div class="short-block">
+      <div class="q">Q8. Distinguish quantitative and qualitative variables.</div>
+      <div class="a">Ans: Quantitative takes numerical values (continuous or discrete). Qualitative/categorical allocates individuals to categories (sex, color).</div>
+    </div><div class="short-block">
+      <div class="q">Q9. Distinguish continuous and discrete variables.</div>
+      <div class="a">Ans: Continuous takes all values in an interval. Discrete takes isolated points, usually counting integers.</div>
+    </div><div class="short-block">
+      <div class="q">Q10. Define Descriptive and Inferential Statistics.</div>
+      <div class="a">Ans: Descriptive: organize, summarize, present sample data. Inferential: infer population characteristics from sample using probability.</div>
+    </div><div class="short-block">
+      <div class="q">Q11. What are the four main aspects of a Statistical Problem?</div>
+      <div class="a">Ans: (1) Population definition and objectives, (2) Experiment/sampling design, (3) Data collection and analysis, (4) Model selection and population statements.</div>
+    </div><div class="short-block">
+      <div class="q">Q12. Distinguish primary and secondary data with sources.</div>
+      <div class="a">Ans: Primary: first-hand raw data (personal investigation, investigators, questionnaire, telephone, internet). Secondary: already collected and treated (government, semi-government, research orgs, journals, internet).</div>
+    </div><div class="short-block">
+      <div class="q">Q13. Define Experiment and Sample Survey.</div>
+      <div class="a">Ans: Experiment: controls treatment allocation. Survey: controls unit selection from a frame. No treatments in surveys.</div>
+    </div><div class="short-block">
+      <div class="q">Q14. What is sampling variability?</div>
+      <div class="a">Ans: Different samples from the same population may give different results because a sample is only a part of the population.</div>
+    </div><div class="short-block">
+      <div class="q">Q15. Define order statistics.</div>
+      <div class="a">Ans: Data arranged in order Y₍₁₎, Y₍₂₎,…,Y₍ₙ₎. Y₍₁₎ = minimum, Y₍ₙ₎ = maximum.</div>
+    </div><div class="short-block">
+      <div class="q">Q16. Fill in: Purpose of sample is to draw inference about ___?</div>
+      <div class="a">Ans: Population.</div>
+    </div><div class="short-block">
+      <div class="q">Q17. Fill in: Proportion is always ___ or equal to one.</div>
+      <div class="a">Ans: Less than or equal to one (between 0 and 1).</div>
+    </div><div class="short-block">
+      <div class="q">Q18. Fill in: Sum of random errors equals ___?</div>
+      <div class="a">Ans: Zero.</div>
+    </div><div class="short-block">
+      <div class="q">Q19. Fill in: First hand data is called ___?</div>
+      <div class="a">Ans: Primary data.</div>
+    </div><div class="short-block">
+      <div class="q">Q20. True or False: Parameter is computed from sample.</div>
+      <div class="a">Ans: False. Parameter is from population; statistic is from sample.</div>
+    </div>
+</body>
+</html>

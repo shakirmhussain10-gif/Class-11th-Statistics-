@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { margin: 20mm 15mm; size: A4; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #000;
+    background: #fff;
+    padding: 0;
+  }
+  .cover {
+    text-align: center;
+    padding: 60px 20px;
+    page-break-after: always;
+    border: 2px solid #000;
+    margin-bottom: 20px;
+  }
+  .cover h1 { font-size: 22pt; margin-bottom: 10px; }
+  .cover h2 { font-size: 16pt; font-weight: normal; margin-bottom: 30px; }
+  .cover p { font-size: 11pt; margin: 5px 0; }
+  h2.chapter-title {
+    font-size: 16pt;
+    border-bottom: 2px solid #000;
+    padding-bottom: 8px;
+    margin: 25px 0 15px;
+    page-break-after: avoid;
+  }
+  h3.section-title {
+    font-size: 13pt;
+    margin: 18px 0 10px;
+    page-break-after: avoid;
+  }
+  p { margin-bottom: 8px; text-align: justify; }
+  ul, ol { margin: 8px 0 8px 25px; }
+  li { margin-bottom: 4px; }
+  strong { font-weight: bold; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 10pt;
+  }
+  th, td {
+    border: 1px solid #000;
+    padding: 5px 8px;
+    text-align: left;
+  }
+  th { background: #f0f0f0; font-weight: bold; }
+  .mcq-block, .short-block {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px dotted #ccc;
+    page-break-inside: avoid;
+  }
+  .mcq-block .q { font-weight: bold; margin-bottom: 5px; }
+  .mcq-block .opts { margin-left: 15px; }
+  .mcq-block .ans { margin-top: 5px; font-style: italic; }
+  .short-block .q { font-weight: bold; margin-bottom: 5px; }
+  .short-block .a { margin-left: 15px; }
+  .page-header {
+    text-align: center;
+    font-size: 9pt;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+  }
+  .section-divider {
+    page-break-before: always;
+    margin-top: 0;
+  }
+  .section-divider h2 {
+    font-size: 14pt;
+    text-align: center;
+    border: 1px solid #000;
+    padding: 10px;
+    margin-bottom: 15px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="cover">
+    <p style="font-size:10pt;margin-bottom:30px;">PUNJAB CURRICULUM AND TEXTBOOK BOARD, LAHORE</p>
+    <h1>A Textbook of STATISTICS</h1>
+    <h2>For Class 11</h2>
+    <p style="margin-top:40px;font-size:14pt;font-weight:bold;">Chapter 2</p>
+    <p style="font-size:13pt;">Representation of Data</p>
+    <p style="margin-top:40px;">Complete Study Guide</p>
+    <p>Notes · MCQs · Short Questions with Answers</p>
+    <p style="margin-top:30px;font-size:10pt;">English Language</p>
+  </div>
+
+  <div class="page-header">Class 11 Statistics — Chapter 2: Representation of Data</div>
+  <h2 class="chapter-title">CHAPTER 2: REPRESENTATION OF DATA</h2><h3 class="section-title">STUDY NOTES</h3><h3 class="section-title">2.1 Introduction</h3>
+<p>Scientific experiments collect data (batches of numbers = sample). To extract information, data must be <strong>organized and summarized</strong> using graphs or summary numbers (centre and spread).</p><h3 class="section-title">2.2 Classification</h3>
+<p><strong>Classification:</strong> Arranging observations into classes/categories by common characteristics.</p>
+<ul>
+<li><strong>One-way classification:</strong> One characteristic.</li>
+<li><strong>Two-way classification:</strong> Two characteristics.</li>
+<li><strong>Three-way classification:</strong> Three characteristics.</li>
+</ul><h3 class="section-title">2.3 Tabulation</h3>
+<p><strong>Tabulation:</strong> Making tables; arranging data into rows and columns. Can be simple, double, triple, or complex.</p>
+<p><strong>Parts of a Table:</strong></p>
+<ol>
+<li><strong>Title:</strong> Brief, self-explanatory heading.</li>
+<li><strong>Column Captions (Box-head):</strong> Headings for columns.</li>
+<li><strong>Row Captions (Stub):</strong> Headings for rows.</li>
+<li><strong>Body:</strong> Data entries in cells.</li>
+<li><strong>Source Note:</strong> Data source at end.</li>
+<li><strong>Spacing and Ruling:</strong> Lines for separation; use ... or --- for no entry (not zero).</li>
+<li><strong>Prefatory Notes and Footnotes:</strong> Explanatory notes (footnotes marked with *).</li>
+</ol><h3 class="section-title">2.4 Frequency Distribution</h3>
+<p><strong>Frequency Distribution:</strong> Compact table showing categories and their frequencies.</p>
+<ul>
+<li><strong>Frequency (f):</strong> Number of values in a category.</li>
+<li><strong>Relative Frequency (r.f):</strong> Observed frequency ÷ total frequency. Sum = 1.</li>
+</ul>
+<p><strong>Steps for Continuous Data:</strong></p>
+<ol>
+<li><strong>Range</strong> = Maximum − Minimum</li>
+<li><strong>Number of classes (c):</strong> c = 1 + 3.3 log(n) or c ≈ √n</li>
+<li><strong>Class width (h):</strong> h = Range ÷ number of classes</li>
+<li><strong>Class Limits:</strong> Endpoints (both included).</li>
+<li><strong>Class Boundaries:</strong> Converted for continuity (one more decimal place).</li>
+<li><strong>Class Midpoint (Yᵢ):</strong> Average of boundaries.</li>
+<li><strong>Tally marks</strong> for counting.</li>
+</ol>
+<p><strong>Example 2.1:</strong> 30 student heights. Range=25, c≈6, h≈5. Classes: 86-90, 91-95, …, 111-115. Boundaries: 85.5-90.5, etc.</p>
+<p><strong>Discrete Data:</strong> List possible values, tally count, find f and r.f.</p>
+<p><strong>Example 2.2:</strong> Rotten potatoes (20 samples). Data: 1,2,4,3,0,1,2,3,1,1,0,2,1,0,2,3,0,0,1,3</p>
+<p><strong>Categorical Data:</strong> List categories, tally, find frequencies.</p>
+<p><strong>Open-end classes:</strong> First or last class has no fixed limit (e.g., "Below 5", "75 and above").</p><h3 class="section-title">2.5 Cumulative Frequency Distribution</h3>
+<p><strong>Cumulative Frequency (c.f):</strong> Sum of frequencies of all preceding classes plus current class. Shows values ≤ upper class limit.</p>
+<p><strong>Cumulative Relative Frequency (c.r.f):</strong> c.f ÷ total, or sum of preceding r.f values.</p>
+<p><strong>Percentage Cumulative Frequency:</strong> c.r.f × 100.</p>
+<p><strong>Example 2.4:</strong> Hours worked (265 people): x=6,7,8,9,10,11,12,13; f=24,66,80,48,28,14,4,1. r.f sums to 1.00.</p>
+<p><strong>Example 2.5:</strong> c.f values: 24, 90, 170, 218, 246, 260, 264, 265.</p>
+<p><strong>For discrete data (Example 2.2):</strong> c.f: 5, 11, 15, 19, 20.</p><h3 class="section-title">2.6 Graphic Representation of Data</h3>
+<p>Graphs should be examined before formal analysis.</p>
+<p><strong>Uses of graphs:</strong> Check assumptions, subjective impression, suggest analysis type, visual representation, detect outliers.</p>
+<p><strong>Outliers:</strong> Values highly inconsistent with main data (copying errors or genuinely different).</p>
+<p><strong>Important points:</strong> Label axes, uniform units, keep simple, clear title, identical scales for comparison, don't join dots in scatter plots.</p>
+<p><strong>Data analysis approach:</strong> (1) Exploratory data analysis with diagrams, (2) Formal analysis, (3) Compare results.</p><h3 class="section-title">2.6.1 Simple Bar Diagram</h3>
+<p>Used for discrete/categorical data. Variable values on x-axis, bar height = frequency on y-axis. Gaps between bars emphasize discrete nature.</p>
+<p><strong>Example:</strong> Rotten potatoes (0→5, 1→6, 2→4, 3→4, 4→1).</p><h3 class="section-title">2.6.2 Multiple Bar Diagram</h3>
+<p>Extension of simple bar diagram for two or more related data sets. Groups of bars for comparison.</p>
+<p><strong>Example 2.6:</strong> Wheat production (thousands kg) in Punjab localities 1987-1989.</p>
+<table ><tr><th>Year</th><th>1987</th><th>1988</th><th>1989</th></tr>
+<tr><td>Locality I</td><td>500</td><td>600</td><td>200</td></tr>
+<tr><td>Locality II</td><td>600</td><td>700</td><td>400</td></tr>
+<tr><td>Locality III</td><td>800</td><td>700</td><td>500</td></tr></table><h3 class="section-title">2.6.3 Sub-divided Bar Diagram</h3>
+<p>Each bar (total) divided into segments (components). E.g., total population divided into male/female.</p>
+<p><strong>Example 2.7:</strong> Blood groups A(500), B(300), O(400). Females: 200, 100, 200 respectively.</p><h3 class="section-title">2.6.4 Pie Diagram</h3>
+<p>Circle divided into sectors. <strong>Angle Q = (Component/Total) × 360°</strong></p>
+<p><strong>Example 2.8:</strong> Fertilizer 200 thousand kg: Wheat 75°→135°, Sugarcane 80→144°, Maize 30→54°, Lentils 15→27°. Total = 360°.</p><h3 class="section-title">2.6.5 Histogram</h3>
+<p>Graphic representation of grouped data distribution.</p>
+<ul>
+<li><strong>X-axis:</strong> Class boundaries</li>
+<li><strong>Y-axis:</strong> Frequencies</li>
+</ul>
+<p><strong>Equal class width:</strong> Rectangle height ∝ frequency.</p>
+<p><strong>Area of rectangle</strong> = width of class × frequency of class.</p>
+<p><strong>Figure 2.5 (Student heights):</strong> Class width = 5. Total area = 5(6)+5(4)+5(10)+5(6)+5(3)+5(1) = <strong>150</strong>.</p>
+<p><strong>Unequal class width:</strong> Rectangle <strong>area</strong> ∝ frequency. Height (adjusted frequency) = frequency ÷ class width.</p>
+<p>Unequal intervals used when: (1) highly skewed distributions, (2) grouping similar cases.</p>
+<p><strong>Example 2.9:</strong> Ages of 51 members — unequal class widths.</p>
+<table ><tr><th>Classes</th><th>f</th><th>Width</th><th>Adjusted Height (f/width)</th></tr>
+<tr><td>2–4</td><td>5</td><td>2</td><td>2.5</td></tr>
+<tr><td>4–8</td><td>10</td><td>4</td><td>2.5</td></tr>
+<tr><td>8–12</td><td>12</td><td>4</td><td>3.0</td></tr>
+<tr><td>12–16</td><td>14</td><td>4</td><td>3.5</td></tr>
+<tr><td>16–22</td><td>6</td><td>6</td><td>1.0</td></tr>
+<tr><td>22–30</td><td>4</td><td>8</td><td>0.5</td></tr></table>
+<p><strong>Histogram for discrete data:</strong> Mark values on x-axis, frequencies on y-axis. Draw rectangle centered on each value with equal width (0.5 units each side). <strong>Example 2.2:</strong> Rotten potatoes 0–4 (Figure 2.7).</p>
+<p><strong>Advantages of histograms:</strong> (1) gives range, (2) gives location, (3) clue about skewness, (4) out-of-control situation information.</p>
+<p>Ungrouped data must be grouped first.</p><h3 class="section-title">2.6.6 Frequency Polygon and Frequency Curve</h3>
+<p><strong>Frequency Polygon:</strong> Closed geometric figure displaying frequency distribution.</p>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Calculate mid-values of class boundaries</li>
+<li>Mark mid-values on x-axis</li>
+<li>Mark frequencies on y-axis</li>
+<li>Plot frequencies, join with straight lines, extend ends to x-axis to close figure</li>
+</ol>
+<p>Can also be obtained by joining upper midpoints of histogram rectangles.</p>
+<p><strong>Frequency Curve:</strong> Smoothed frequency polygon — shows symmetry or skewness.</p>
+<p><strong>Cumulative Frequency Polygon (Ogive):</strong> Increasing function. Starts at lower boundary of first class (height 0), ends at upper boundary of last class (height = total frequency).</p>
+<p><strong>Figure 2.8:</strong> Frequency polygon — points at midpoints (88,6), (93,4), (98,10), (103,6), (108,3), (113,1). Extended to 83 and 118 on x-axis.</p>
+<p><strong>Figure 2.9:</strong> Cumulative frequency polygon using upper class boundaries and c.r.f. Used to locate <strong>quartiles and percentiles</strong>. c.r.f = 0.25 → 25th percentile ≈ <strong>92.37</strong> (first quartile Q1).</p>
+<p><strong>Discrete cumulative frequency polygon (Figure 2.10):</strong> Step/staircase function. At each value, vertical jump = frequency, then horizontal to next value. Can use c.f, c.r.f, or percentage c.f on y-axis.</p><h3 class="section-title">2.6.7 Scatter Plots</h3>
+<p><strong>Bivariate data:</strong> Two variables measured on each individual → n pairs (x<sub>i</sub>, y<sub>i</sub>).</p>
+<p><strong>Scatter Plot:</strong> One variable on x-axis, other on y-axis. Each pair plotted as point (× or dot). Best way to study bivariate problems.</p>
+<p><strong>i) Paired measurements on same variable:</strong> Units deliberately paired (e.g., twins). Results within pair more similar than between pairs.</p>
+<p><strong>Example 2.10:</strong> Milk yield — morning vs evening.</p>
+<table ><tr><th>Morning</th><td>4.5, 6.0, 5.5, 3.5, 4.5, 6.5, 7.0, 5.0, 4.5, 6.5</td></tr>
+<tr><th>Evening</th><td>5.5, 6.5, 6.0, 5.5, 7.0, 5.5, 8.0, 6.0, 8.5, 7.0</td></tr></table>
+<p><strong>Line of equality:</strong> 45° line where morning = evening. Most points above line → more milk in evening than morning.</p>
+<p><strong>ii) Two related measurements:</strong> Different but related variables (e.g., soil nitrogen and yield).</p>
+<p><strong>Example 2.11:</strong> 7 locations — soil nitrogen and yield (kg).</p>
+<table ><tr><th>Location</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr>
+<tr><td>Soil nitrogen</td><td>8.5</td><td>7.0</td><td>6.5</td><td>6.0</td><td>7.0</td><td>8.0</td><td>7.5</td></tr>
+<tr><td>Yield (kg)</td><td>9.0</td><td>7.5</td><td>6.0</td><td>4.5</td><td>6.0</td><td>7.0</td><td>6.0</td></tr></table>
+<p>Scatter plot shows: as soil nitrogen increases, yield also increases (positive relationship).</p><h3 class="section-title">2.7 Bivariate Frequency Distribution</h3>
+<p>Frequency distribution considering <strong>two variables at a time</strong>. Pairs (x<sub>i</sub>, y<sub>i</sub>) allocated at intersection of classes for both variables.</p>
+<p><strong>Example 2.12:</strong> 25 students — height (feet) and weight (kg).</p>
+<p><strong>Height:</strong> Range 4.3–5.9. Interval 0.5, 4 classes. Limits: 4.0–4.4, 4.5–4.9, 5.0–5.4, 5.5–5.9. Boundaries: 3.95–4.45, 4.45–4.95, 4.95–5.45, 5.45–5.95.</p>
+<p><strong>Weight:</strong> Range 46–69. Interval 5, 5 classes. Limits: 44–49, 50–54, 55–59, 60–64, 65–69. Boundaries: 44.5–49.5, 49.5–54.5, 54.5–59.5, 59.5–64.5, 64.5–69.5.</p>
+<p><strong>Table 2.8 — Bivariate frequency table (Weight × Height):</strong></p>
+<table ><tr><th>WeightHeight</th><th>3.95–4.45</th><th>4.45–4.95</th><th>4.95–5.45</th><th>5.45–5.95</th></tr>
+<tr><td>44.5–49.5</td><td>1</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>49.5–54.5</td><td>0</td><td>3</td><td>0</td><td>0</td></tr>
+<tr><td>54.5–59.5</td><td>0</td><td>2</td><td>5</td><td>0</td></tr>
+<tr><td>59.5–64.5</td><td>0</td><td>0</td><td>3</td><td>2</td></tr>
+<tr><td>64.5–69.5</td><td>0</td><td>0</td><td>2</td><td>5</td></tr></table>
+<p>Each cell shows number of individuals with that weight-height combination. E.g., 5 individuals with weight 64.5–69.5 kg and height 5.45–5.95 feet.</p><div class="section-divider"><h2>MCQs — Chapter 2</h2></div><div class="mcq-block">
+      <div class="q">Q1. Classification by one characteristic is:</div>
+      <div class="opts">
+        <div>a) Two-way</div><div>b) One-way classification</div><div>c) Three-way</div><div>d) Tabulation</div>
+      </div>
+      <div class="ans">Answer: b) One-way classification</div>
+    </div><div class="mcq-block">
+      <div class="q">Q2. Process of making tables is:</div>
+      <div class="opts">
+        <div>a) Classification</div><div>b) Tabulation</div><div>c) Frequency</div><div>d) Histogram</div>
+      </div>
+      <div class="ans">Answer: b) Tabulation</div>
+    </div><div class="mcq-block">
+      <div class="q">Q3. Frequency (f) is:</div>
+      <div class="opts">
+        <div>a) Total observations</div><div>b) Number of values in a category</div><div>c) Class width</div><div>d) Range</div>
+      </div>
+      <div class="ans">Answer: b) Number of values in a category</div>
+    </div><div class="mcq-block">
+      <div class="q">Q4. Relative frequency equals:</div>
+      <div class="opts">
+        <div>a) f × total</div><div>b) f ÷ total</div><div>c) total ÷ f</div><div>d) f + total</div>
+      </div>
+      <div class="ans">Answer: b) f ÷ total</div>
+    </div><div class="mcq-block">
+      <div class="q">Q5. Sum of relative frequencies equals:</div>
+      <div class="opts">
+        <div>a) 0</div><div>b) 1 (approximately)</div><div>c) 100</div><div>d) n</div>
+      </div>
+      <div class="ans">Answer: b) 1 (approximately)</div>
+    </div><div class="mcq-block">
+      <div class="q">Q6. Range formula is:</div>
+      <div class="opts">
+        <div>a) Max + Min</div><div>b) Max − Min</div><div>c) Min − Max</div><div>d) n − 1</div>
+      </div>
+      <div class="ans">Answer: b) Max − Min</div>
+    </div><div class="mcq-block">
+      <div class="q">Q7. Number of classes formula (Sturges):</div>
+      <div class="opts">
+        <div>a) 1 + 3.3 log(n)</div><div>b) n/2</div><div>c) log n</div><div>d) √n only</div>
+      </div>
+      <div class="ans">Answer: a) 1 + 3.3 log(n)</div>
+    </div><div class="mcq-block">
+      <div class="q">Q8. Class width equals:</div>
+      <div class="opts">
+        <div>a) Range × classes</div><div>b) Range ÷ classes</div><div>c) Total ÷ f</div><div>d) Max − Min only</div>
+      </div>
+      <div class="ans">Answer: b) Range ÷ classes</div>
+    </div><div class="mcq-block">
+      <div class="q">Q9. Class boundaries differ from limits to ensure:</div>
+      <div class="opts">
+        <div>a) Larger classes</div><div>b) Continuity</div><div>c) Smaller range</div><div>d) Open classes</div>
+      </div>
+      <div class="ans">Answer: b) Continuity</div>
+    </div><div class="mcq-block">
+      <div class="q">Q10. Cumulative frequency shows values:</div>
+      <div class="opts">
+        <div>a) Greater than limit</div><div>b) Less than or equal to upper limit</div><div>c) Equal to mean</div><div>d) Only maximum</div>
+      </div>
+      <div class="ans">Answer: b) Less than or equal to upper limit</div>
+    </div><div class="mcq-block">
+      <div class="q">Q11. c.r.f is obtained by:</div>
+      <div class="opts">
+        <div>a) f × total</div><div>b) c.f ÷ total</div><div>c) total ÷ c.f</div><div>d) f − total</div>
+      </div>
+      <div class="ans">Answer: b) c.f ÷ total</div>
+    </div><div class="mcq-block">
+      <div class="q">Q12. Open-end class example:</div>
+      <div class="opts">
+        <div>a) 86-90</div><div>b) Below 5</div><div>c) 90.5-95.5</div><div>d) Midpoint 88</div>
+      </div>
+      <div class="ans">Answer: b) Below 5</div>
+    </div><div class="mcq-block">
+      <div class="q">Q13. Simple bar diagram is for:</div>
+      <div class="opts">
+        <div>a) Continuous only</div><div>b) Discrete or categorical data</div><div>c) Open classes only</div><div>d) Secondary data</div>
+      </div>
+      <div class="ans">Answer: b) Discrete or categorical data</div>
+    </div><div class="mcq-block">
+      <div class="q">Q14. Multiple bar diagram compares:</div>
+      <div class="opts">
+        <div>a) One variable only</div><div>b) Two or more related data sets</div><div>c) Only percentages</div><div>d) Only cumulative data</div>
+      </div>
+      <div class="ans">Answer: b) Two or more related data sets</div>
+    </div><div class="mcq-block">
+      <div class="q">Q15. Sub-divided bar diagram shows:</div>
+      <div class="opts">
+        <div>a) Only totals</div><div>b) Components of each total</div><div>c) Only frequencies</div><div>d) Only ranges</div>
+      </div>
+      <div class="ans">Answer: b) Components of each total</div>
+    </div><div class="mcq-block">
+      <div class="q">Q16. Pie chart angle formula:</div>
+      <div class="opts">
+        <div>a) (Part/Total)×100</div><div>b) (Part/Total)×360°</div><div>c) (Total/Part)×360°</div><div>d) Part×Total</div>
+      </div>
+      <div class="ans">Answer: b) (Part/Total)×360°</div>
+    </div><div class="mcq-block">
+      <div class="q">Q17. Sum of pie chart angles equals:</div>
+      <div class="opts">
+        <div>a) 100°</div><div>b) 180°</div><div>c) 360°</div><div>d) 270°</div>
+      </div>
+      <div class="ans">Answer: c) 360°</div>
+    </div><div class="mcq-block">
+      <div class="q">Q18. In histogram, x-axis shows:</div>
+      <div class="opts">
+        <div>a) Frequencies</div><div>b) Class boundaries</div><div>c) Percentages</div><div>d) Categories only</div>
+      </div>
+      <div class="ans">Answer: b) Class boundaries</div>
+    </div><div class="mcq-block">
+      <div class="q">Q19. For unequal class widths, histogram uses:</div>
+      <div class="opts">
+        <div>a) Height only</div><div>b) Area proportional to frequency</div><div>c) Width only</div><div>d) Midpoints only</div>
+      </div>
+      <div class="ans">Answer: b) Area proportional to frequency</div>
+    </div><div class="mcq-block">
+      <div class="q">Q20. Outliers are:</div>
+      <div class="opts">
+        <div>a) Average values</div><div>b) Highly inconsistent values</div><div>c) Class midpoints</div><div>d) Tally marks</div>
+      </div>
+      <div class="ans">Answer: b) Highly inconsistent values</div>
+    </div><div class="mcq-block">
+      <div class="q">Q21. Exploratory data analysis is step:</div>
+      <div class="opts">
+        <div>a) Third</div><div>b) First in analysis approach</div><div>c) Last</div><div>d) Optional only</div>
+      </div>
+      <div class="ans">Answer: b) First in analysis approach</div>
+    </div><div class="mcq-block">
+      <div class="q">Q22. For rotten potatoes, frequency of 0 is:</div>
+      <div class="opts">
+        <div>a) 6</div><div>b) 5</div><div>c) 4</div><div>d) 1</div>
+      </div>
+      <div class="ans">Answer: b) 5</div>
+    </div><div class="mcq-block">
+      <div class="q">Q23. Wheat fertilizer angle in pie chart (75/200):</div>
+      <div class="opts">
+        <div>a) 75°</div><div>b) 135°</div><div>c) 144°</div><div>d) 54°</div>
+      </div>
+      <div class="ans">Answer: b) 135°</div>
+    </div><div class="mcq-block">
+      <div class="q">Q24. Box-head contains:</div>
+      <div class="opts">
+        <div>a) Row captions</div><div>b) Column captions</div><div>c) Footnotes only</div><div>d) Source note</div>
+      </div>
+      <div class="ans">Answer: b) Column captions</div>
+    </div><div class="mcq-block">
+      <div class="q">Q25. Stub contains:</div>
+      <div class="opts">
+        <div>a) Column captions</div><div>b) Row captions</div><div>c) Title</div><div>d) Body only</div>
+      </div>
+      <div class="ans">Answer: b) Row captions</div>
+    </div><div class="mcq-block">
+      <div class="q">Q26. Tally marks are used for:</div>
+      <div class="opts">
+        <div>a) Drawing graphs</div><div>b) Counting observations</div><div>c) Finding range</div><div>d) Calculating mean</div>
+      </div>
+      <div class="ans">Answer: b) Counting observations</div>
+    </div><div class="mcq-block">
+      <div class="q">Q27. Percentage c.f equals:</div>
+      <div class="opts">
+        <div>a) c.f × 100</div><div>b) c.r.f × 100</div><div>c) r.f × 10</div><div>d) f × 100</div>
+      </div>
+      <div class="ans">Answer: b) c.r.f × 100</div>
+    </div><div class="mcq-block">
+      <div class="q">Q28. Histogram requires data to be:</div>
+      <div class="opts">
+        <div>a) Ungrouped always</div><div>b) Grouped</div><div>c) Categorical only</div><div>d) Secondary only</div>
+      </div>
+      <div class="ans">Answer: b) Grouped</div>
+    </div><div class="mcq-block">
+      <div class="q">Q29. Gaps in bar chart emphasize:</div>
+      <div class="opts">
+        <div>a) Continuity</div><div>b) Discrete nature of variable</div><div>c) Cumulative frequency</div><div>d) Equal width</div>
+      </div>
+      <div class="ans">Answer: b) Discrete nature of variable</div>
+    </div><div class="mcq-block">
+      <div class="q">Q30. In Example 2.4, total frequency is:</div>
+      <div class="opts">
+        <div>a) 200</div><div>b) 265</div><div>c) 300</div><div>d) 100</div>
+      </div>
+      <div class="ans">Answer: b) 265</div>
+    </div><div class="mcq-block">
+      <div class="q">Q31. Area of histogram rectangle equals:</div>
+      <div class="opts">
+        <div>a) Frequency only</div><div>b) Width × frequency</div><div>c) Width only</div><div>d) Midpoint × frequency</div>
+      </div>
+      <div class="ans">Answer: b) Width × frequency</div>
+    </div><div class="mcq-block">
+      <div class="q">Q32. For unequal class intervals, histogram height is:</div>
+      <div class="opts">
+        <div>a) Equal to frequency</div><div>b) Frequency ÷ class width</div><div>c) Class width ÷ frequency</div><div>d) Total frequency</div>
+      </div>
+      <div class="ans">Answer: b) Frequency ÷ class width</div>
+    </div><div class="mcq-block">
+      <div class="q">Q33. Adjusted frequency for class 2–4 with f=5, width=2 is:</div>
+      <div class="opts">
+        <div>a) 2.5</div><div>b) 5</div><div>c) 10</div><div>d) 0.4</div>
+      </div>
+      <div class="ans">Answer: a) 2.5</div>
+    </div><div class="mcq-block">
+      <div class="q">Q34. Histogram for discrete data: rectangles centered with width:</div>
+      <div class="opts">
+        <div>a) 1 unit total</div><div>b) 0.5 units each side</div><div>c) Class boundaries only</div><div>d) No width</div>
+      </div>
+      <div class="ans">Answer: b) 0.5 units each side</div>
+    </div><div class="mcq-block">
+      <div class="q">Q35. A histogram gives information about:</div>
+      <div class="opts">
+        <div>a) Only mean</div><div>b) Range, location, skewness</div><div>c) Only median</div><div>d) Only mode</div>
+      </div>
+      <div class="ans">Answer: b) Range, location, skewness</div>
+    </div><div class="mcq-block">
+      <div class="q">Q36. Frequency polygon is a:</div>
+      <div class="opts">
+        <div>a) Open figure</div><div>b) Closed geometric figure</div><div>c) Circle</div><div>d) Bar chart</div>
+      </div>
+      <div class="ans">Answer: b) Closed geometric figure</div>
+    </div><div class="mcq-block">
+      <div class="q">Q37. Smoothed frequency polygon is called:</div>
+      <div class="opts">
+        <div>a) Histogram</div><div>b) Frequency curve</div><div>c) Ogive</div><div>d) Pie chart</div>
+      </div>
+      <div class="ans">Answer: b) Frequency curve</div>
+    </div><div class="mcq-block">
+      <div class="q">Q38. Cumulative frequency polygon is also called:</div>
+      <div class="opts">
+        <div>a) Histogram</div><div>b) Ogive</div><div>c) Bar diagram</div><div>d) Scatter plot</div>
+      </div>
+      <div class="ans">Answer: b) Ogive</div>
+    </div><div class="mcq-block">
+      <div class="q">Q39. Ogive is used to locate:</div>
+      <div class="opts">
+        <div>a) Mean only</div><div>b) Quartiles and percentiles</div><div>c) Range only</div><div>d) Mode only</div>
+      </div>
+      <div class="ans">Answer: b) Quartiles and percentiles</div>
+    </div><div class="mcq-block">
+      <div class="q">Q40. c.r.f of 0.25 represents:</div>
+      <div class="opts">
+        <div>a) Median</div><div>b) First quartile (25th percentile)</div><div>c) Third quartile</div><div>d) Maximum</div>
+      </div>
+      <div class="ans">Answer: b) First quartile (25th percentile)</div>
+    </div><div class="mcq-block">
+      <div class="q">Q41. Discrete cumulative frequency polygon has:</div>
+      <div class="opts">
+        <div>a) Smooth curve</div><div>b) Step/staircase shape</div><div>c) Circular shape</div><div>d) No pattern</div>
+      </div>
+      <div class="ans">Answer: b) Step/staircase shape</div>
+    </div><div class="mcq-block">
+      <div class="q">Q42. In scatter plot for bivariate data, each pair is:</div>
+      <div class="opts">
+        <div>a) Joined by line</div><div>b) Plotted as a point</div><div>c) Ignored</div><div>d) Averaged</div>
+      </div>
+      <div class="ans">Answer: b) Plotted as a point</div>
+    </div><div class="mcq-block">
+      <div class="q">Q43. Line of equality in scatter plot is at:</div>
+      <div class="opts">
+        <div>a) 90°</div><div>b) 45°</div><div>c) 0°</div><div>d) 180°</div>
+      </div>
+      <div class="ans">Answer: b) 45°</div>
+    </div><div class="mcq-block">
+      <div class="q">Q44. Points above line of equality mean:</div>
+      <div class="opts">
+        <div>a) x > y</div><div>b) y > x</div><div>c) x = y</div><div>d) No relationship</div>
+      </div>
+      <div class="ans">Answer: b) y > x</div>
+    </div><div class="mcq-block">
+      <div class="q">Q45. Example 2.11 shows relationship between:</div>
+      <div class="opts">
+        <div>a) Morning and evening milk</div><div>b) Soil nitrogen and yield</div><div>c) Height and weight only</div><div>d) Age and frequency</div>
+      </div>
+      <div class="ans">Answer: b) Soil nitrogen and yield</div>
+    </div><div class="mcq-block">
+      <div class="q">Q46. Bivariate frequency distribution considers:</div>
+      <div class="opts">
+        <div>a) One variable</div><div>b) Two variables at a time</div><div>c) Three variables</div><div>d) No variables</div>
+      </div>
+      <div class="ans">Answer: b) Two variables at a time</div>
+    </div><div class="mcq-block">
+      <div class="q">Q47. In bivariate table, cell value represents:</div>
+      <div class="opts">
+        <div>a) Single variable frequency</div><div>b) Joint frequency of two variables</div><div>c) Total only</div><div>d) Relative frequency only</div>
+      </div>
+      <div class="ans">Answer: b) Joint frequency of two variables</div>
+    </div><div class="mcq-block">
+      <div class="q">Q48. Total area under equal-width histogram (Example 2.5) is:</div>
+      <div class="opts">
+        <div>a) 30</div><div>b) 150</div><div>c) 100</div><div>d) 25</div>
+      </div>
+      <div class="ans">Answer: b) 150</div>
+    </div><div class="mcq-block">
+      <div class="q">Q49. Frequency polygon ends are extended to:</div>
+      <div class="opts">
+        <div>a) Y-axis</div><div>b) X-axis to close figure</div><div>c) Origin only</div><div>d) Maximum frequency</div>
+      </div>
+      <div class="ans">Answer: b) X-axis to close figure</div>
+    </div><div class="section-divider"><h2>SHORT QUESTIONS — Chapter 2</h2></div><div class="short-block">
+      <div class="q">Q1. Define classification and its types.</div>
+      <div class="a">Ans: Classification arranges observations into categories. Types: one-way (one characteristic), two-way (two), three-way (three).</div>
+    </div><div class="short-block">
+      <div class="q">Q2. What is tabulation? List main parts of a table.</div>
+      <div class="a">Ans: Tabulation is arranging data in rows and columns. Parts: Title, Box-head (column captions), Stub (row captions), Body, Source note, Spacing/ruling, Footnotes.</div>
+    </div><div class="short-block">
+      <div class="q">Q3. Define frequency and relative frequency.</div>
+      <div class="a">Ans: Frequency (f) = number of values in a category. Relative frequency = f ÷ total frequency. Sum of r.f = 1.</div>
+    </div><div class="short-block">
+      <div class="q">Q4. Explain steps to construct frequency distribution for continuous data.</div>
+      <div class="a">Ans: Find range, decide classes (c=1+3.3log n), find class width (h=range/c), set limits and boundaries, find midpoints, tally observations.</div>
+    </div><div class="short-block">
+      <div class="q">Q5. Distinguish class limits and class boundaries.</div>
+      <div class="a">Ans: Class limits are endpoints of intervals. Boundaries are adjusted (one more decimal) for continuity so no observation falls exactly on boundary.</div>
+    </div><div class="short-block">
+      <div class="q">Q6. What are open-end classes?</div>
+      <div class="a">Ans: Classes where lower limit of first or upper limit of last class is not fixed (e.g., Below 5, 75 and above).</div>
+    </div><div class="short-block">
+      <div class="q">Q7. Define cumulative frequency and c.r.f.</div>
+      <div class="a">Ans: c.f = sum of frequencies up to that class. c.r.f = c.f ÷ total or sum of r.f values. Percentage c.f = c.r.f × 100.</div>
+    </div><div class="short-block">
+      <div class="q">Q8. Why use relative cumulative frequencies for comparison?</div>
+      <div class="a">Ans: Raw numbers distort comparison when sample sizes differ; relative values standardize comparison.</div>
+    </div><div class="short-block">
+      <div class="q">Q9. List five uses of graphs in statistics.</div>
+      <div class="a">Ans: Check assumptions, subjective impression, suggest analysis, visual representation, detect outliers/variability.</div>
+    </div><div class="short-block">
+      <div class="q">Q10. How to construct a simple bar diagram?</div>
+      <div class="a">Ans: Plot variable values/categories on x-axis, draw bars with heights equal to frequencies on y-axis.</div>
+    </div><div class="short-block">
+      <div class="q">Q11. What is a multiple bar diagram?</div>
+      <div class="a">Ans: Extension of simple bar diagram showing two or more related data sets as grouped bars for comparison.</div>
+    </div><div class="short-block">
+      <div class="q">Q12. What is a sub-divided bar diagram?</div>
+      <div class="a">Ans: Bar representing total divided into segments showing component parts (e.g., male/female in each category).</div>
+    </div><div class="short-block">
+      <div class="q">Q13. Write formula for pie chart sector angle.</div>
+      <div class="a">Ans: Q = (Component part / Total) × 360°</div>
+    </div><div class="short-block">
+      <div class="q">Q14. How to draw histogram for equal class intervals?</div>
+      <div class="a">Ans: Mark class boundaries on x-axis, frequencies on y-axis, draw rectangles with heights proportional to frequencies.</div>
+    </div><div class="short-block">
+      <div class="q">Q15. How does histogram differ for unequal class widths?</div>
+      <div class="a">Ans: Area (not height) is proportional to frequency. Height = frequency ÷ class width.</div>
+    </div><div class="short-block">
+      <div class="q">Q16. Define outliers.</div>
+      <div class="a">Ans: Data values highly inconsistent with main body of data, from errors or genuinely different values.</div>
+    </div><div class="short-block">
+      <div class="q">Q17. What is exploratory data analysis?</div>
+      <div class="a">Ans: Initial step: construct diagrams and summaries to form impression before formal analysis.</div>
+    </div><div class="short-block">
+      <div class="q">Q18. Find range if max=112 and min=87.</div>
+      <div class="a">Ans: Range = 112 − 87 = 25.</div>
+    </div><div class="short-block">
+      <div class="q">Q19. Find r.f if f=6 and total=30.</div>
+      <div class="a">Ans: r.f = 6/30 = 0.200.</div>
+    </div><div class="short-block">
+      <div class="q">Q20. Calculate pie angle for 80/200.</div>
+      <div class="a">Ans: (80/200) × 360° = 144°.</div>
+    </div><div class="short-block">
+      <div class="q">Q21. How is area of a histogram rectangle calculated?</div>
+      <div class="a">Ans: Area = width of class × frequency of class.</div>
+    </div><div class="short-block">
+      <div class="q">Q22. When are unequal class intervals used in histograms?</div>
+      <div class="a">Ans: In highly skewed distributions or when grouping similar cases.</div>
+    </div><div class="short-block">
+      <div class="q">Q23. What is adjusted frequency? Give Example 2.9 value for class 12–16.</div>
+      <div class="a">Ans: Adjusted frequency = frequency ÷ class width. For 12–16: 14/4 = 3.5.</div>
+    </div><div class="short-block">
+      <div class="q">Q24. List four advantages of a histogram.</div>
+      <div class="a">Ans: (1) Gives range, (2) gives location, (3) clue about skewness, (4) out-of-control situation information.</div>
+    </div><div class="short-block">
+      <div class="q">Q25. How to construct a frequency polygon?</div>
+      <div class="a">Ans: Find mid-values of class boundaries, plot on x-axis with frequencies on y-axis, join points with straight lines, extend ends to x-axis.</div>
+    </div><div class="short-block">
+      <div class="q">Q26. What is an ogive? What is it used for?</div>
+      <div class="a">Ans: Cumulative frequency polygon — increasing function used to locate quartiles and percentiles.</div>
+    </div><div class="short-block">
+      <div class="q">Q27. What does c.r.f = 0.25 indicate in Figure 2.9?</div>
+      <div class="a">Ans: 25th percentile (first quartile Q1) ≈ 92.37 — 25% of values are below this.</div>
+    </div><div class="short-block">
+      <div class="q">Q28. How to draw cumulative frequency polygon for discrete data?</div>
+      <div class="a">Ans: Step function: at each value, vertical jump equal to frequency, then horizontal to next value. Y-axis can show c.f, c.r.f, or percentage.</div>
+    </div><div class="short-block">
+      <div class="q">Q29. Define bivariate data and scatter plot.</div>
+      <div class="a">Ans: Bivariate data: two variables per individual as pairs (xᵢ,yᵢ). Scatter plot: one variable on each axis, each pair as a point.</div>
+    </div><div class="short-block">
+      <div class="q">Q30. What is line of equality? Interpret Example 2.10.</div>
+      <div class="a">Ans: 45° line where x=y. In milk yield example, most points above line → more milk in evening than morning.</div>
+    </div><div class="short-block">
+      <div class="q">Q31. Explain Example 2.11 scatter plot conclusion.</div>
+      <div class="a">Ans: Soil nitrogen on x-axis, yield on y-axis. As nitrogen increases, yield increases — positive relationship.</div>
+    </div><div class="short-block">
+      <div class="q">Q32. Define bivariate frequency distribution.</div>
+      <div class="a">Ans: Frequency table for two variables simultaneously; pairs allocated to intersection of row and column classes.</div>
+    </div><div class="short-block">
+      <div class="q">Q33. How to construct bivariate frequency table (Example 2.12)?</div>
+      <div class="a">Ans: Set class limits/boundaries for both variables, assign each (x,y) pair to appropriate cell using tally marks, convert to frequencies.</div>
+    </div>
+</body>
+</html>
